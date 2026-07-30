@@ -19,7 +19,6 @@
 <br />
 
 🔗 **Live Demo:** https://dev-notes-kdjt.vercel.app  
-📁 **GitHub Repo:** https://github.com/aryan45sandilya/DevNotes
 
 <br />
 
