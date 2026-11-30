@@ -181,3 +181,7 @@ browser storage, including theme and other applications' data. Run
 The production build requires a valid Clerk publishable key. Copy `.env.example`
 to `.env.local` and set the Clerk keys for your own application before building
 or deploying. Storage tests and TypeScript checks run without hosted credentials.
+
+## File organization
+
+Application code stays in `src/`, browser assets in `public/`, regression checks in `tests/`, and editor workspace configuration in `.vscode/`. Framework configuration remains at the root.
