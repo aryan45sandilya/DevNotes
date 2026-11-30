@@ -18,7 +18,7 @@
 
 <br />
 
-🔗 **Live Demo:** https://dev-notes-kdjt.vercel.app  
+**Run locally:** follow the installation and Clerk configuration instructions below. The previous demo URL is unavailable as checked on 1 December 2026.
 
 <br />
 
@@ -96,13 +96,16 @@ src/
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/your-username/devos-notes.git
-cd devos-notes
+git clone https://github.com/aryan45sandilya/DevNotes.git
+cd DevNotes
 
 # 2. Install dependencies
 npm install
 
-# 3. Run development server
+# 3. Copy .env.example to .env.local and set your Clerk keys
+cp .env.example .env.local
+
+# 4. Run development server
 npm run dev
 ```
 
