@@ -18,7 +18,7 @@
 
 <br />
 
-🔗 **Live Demo:** https://dev-notes-kdjt.vercel.app  
+**Run locally:** follow the installation and Clerk configuration instructions below. The previous demo URL is unavailable as checked on 1 December 2026.
 
 <br />
 
@@ -96,13 +96,16 @@ src/
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/your-username/devos-notes.git
-cd devos-notes
+git clone https://github.com/aryan45sandilya/DevNotes.git
+cd DevNotes
 
 # 2. Install dependencies
 npm install
 
-# 3. Run development server
+# 3. Copy .env.example to .env.local and set your Clerk keys
+cp .env.example .env.local
+
+# 4. Run development server
 npm run dev
 ```
 
@@ -168,3 +171,13 @@ Built as part of the **Software Development Onboarding Task** — a Notion-inspi
 <div align="center">
   <sub>Made with ⚡ using Next.js 15 · TypeScript · Tailwind CSS</sub>
 </div>
+
+## Workspace reset verification
+
+Reset removes the four DevNotes workspace collections and preserves unrelated
+browser storage, including theme and other applications' data. Run
+`npm run test:storage` for the storage regression checks.
+
+The production build requires a valid Clerk publishable key. Copy `.env.example`
+to `.env.local` and set the Clerk keys for your own application before building
+or deploying. Storage tests and TypeScript checks run without hosted credentials.

@@ -1,3 +1,5 @@
+import { STORAGE_KEYS } from './constants';
+
 // ── Browser localStorage helpers ─────────────────────────
 // Safe wrappers that handle SSR (window undefined) and JSON errors.
 
@@ -21,5 +23,6 @@ export function saveToStorage<T>(key: string, value: T): void {
 }
 
 export function clearStorage(): void {
-  if (typeof window !== 'undefined') localStorage.clear();
+  if (typeof window === 'undefined') return;
+  for (const key of Object.values(STORAGE_KEYS)) localStorage.removeItem(key);
 }
