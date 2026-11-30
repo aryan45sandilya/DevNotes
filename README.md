@@ -168,3 +168,13 @@ Built as part of the **Software Development Onboarding Task** — a Notion-inspi
 <div align="center">
   <sub>Made with ⚡ using Next.js 15 · TypeScript · Tailwind CSS</sub>
 </div>
+
+## Workspace reset verification
+
+Reset removes the four DevNotes workspace collections and preserves unrelated
+browser storage, including theme and other applications' data. Run
+`npm run test:storage` for the storage regression checks.
+
+The production build requires a valid Clerk publishable key. Copy `.env.example`
+to `.env.local` and set the Clerk keys for your own application before building
+or deploying. Storage tests and TypeScript checks run without hosted credentials.

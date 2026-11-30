@@ -6,7 +6,8 @@
     "dev": "next dev --port 3000",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "test:storage": "node --test tests/storage.test.cjs"
   },
   "dependencies": {
     "@clerk/nextjs": "^6.12.12",
