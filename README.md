@@ -185,3 +185,7 @@ or deploying. Storage tests and TypeScript checks run without hosted credentials
 ## File organization
 
 Application code stays in `src/`, browser assets in `public/`, regression checks in `tests/`, and editor workspace configuration in `.vscode/`. Framework configuration remains at the root.
+
+## Walkthrough and local checks
+
+The storage notes distinguish account sign-in from local workspace persistence. See the [code walkthrough](docs/workspace-storage.md) and [local verification guide](docs/workspace-storage-checks.md).
